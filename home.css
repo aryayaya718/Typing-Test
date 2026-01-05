@@ -1,83 +1,97 @@
 @font-face {
-  font-family: 'sora'; /* You give it a name here */
-  src: url('./assets/fonts/Sora/Sora-VariableFont_wght.ttf') format('truetype'); /* Best format */
+  font-family: "sora"; /* You give it a name here */
+  src: url("./assets/fonts/Sora/Sora-VariableFont_wght.ttf") format("truetype"); /* Best format */
   font-weight: normal;
   font-style: normal;
   font-display: swap; /* Improves loading performance */
 }
-body{
-    background-color: black;
-    padding:0px 112px;
-
+body {
+  background-color: black;
+  padding: 0px 112px;
 }
-.Navbar{
-    display:flex;
-    justify-content:space-between;
-    margin-top:32px;
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
 }
-.Titles{
-    font-family:"sora";
-    color: rgb(148, 148, 151);
-    font-weight: 100;
-    margin-right: 5px;
+.Titles {
+  font-family: "sora";
+  color: rgb(148, 148, 151);
+  font-weight: 100;
+  margin-right: 5px;
 }
-#personal-best-div{
-    display:flex;
-    align-items: center;
+#personal-best-div {
+  display: flex;
+  align-items: center;
 }
-.content{
-    font-family:"sora";
-    color: white;
+.content {
+  font-family: "sora";
+  color: white;
 }
-.main{
-    margin:64px 0px
+.main {
+  margin: 64px 0px;
 }
-#header{
-     display: flex;
-     justify-content: space-between;
+#header {
+  display: flex;
+  justify-content: space-between;
 }
-#stats{
-    display: flex;
+#stats {
+  display: flex;
 }
 .divider {
   width: 1px;
   height: 15px; /* Height of the line */
-  background-color:rgb(85, 83, 83);
+  background-color: rgb(85, 83, 83);
   margin: 0 20px; /* Spacing around the line */
 }
-.accuracy{
-    color: rgb(167, 20, 20);
-    font-family:"sora";
-    font-weight: 900;
+.accuracy {
+  color: rgb(214, 77, 91);
+  font-family: "sora";
+  font-weight: 900;
 }
-.controls{
-    display: flex;
+.controls {
+  display: flex;
 }
-input[type="radio"]{
-    opacity: 0;
-    height: 0;
-    width: 0;
-    position: absolute;
+input[type="radio"] {
+  opacity: 0;
+  height: 0;
+  width: 0;
+  position: absolute;
 }
-.label{
-    color:rgb(243, 238, 238);
-    font-family:"sora";
-    border:1px solid rgb(125, 121, 121);
-    border-radius:5px;
-    padding:2px 5px;
- 
+.label {
+  color: rgb(243, 238, 238);
+  font-family: "sora";
+  border: 1px solid rgb(125, 121, 121);
+  border-radius: 5px;
+  padding: 2px 5px;
 }
-.label:hover{
-    cursor: pointer;
-    color: rgb(76, 166, 255);
-    border-color: rgb(76, 166, 255);
+.label:hover {
+  cursor: pointer;
+  color: rgb(76, 166, 255);
+  border-color: rgb(76, 166, 255);
 }
-input[type="radio"]:checked + label{
-      cursor: pointer;
-    color: rgb(76, 166, 255);
-    border-color:rgb(76, 166, 255);
+input[type="radio"]:checked + label {
+  cursor: pointer;
+  color: rgb(76, 166, 255);
+  border-color: rgb(76, 166, 255);
 }
-#text{
-    font-family: 'sora';
-    color: white;
+#text {
+  font-family: "sora";
+  font-size: 40px;
+  margin-top: 32px;
+}
+.gray {
+  color: rgb(148, 148, 151);
+}
+.gray.green {
+  color: rgb(77, 214, 123);
+}
+.gray.red {
+  color: rgb(214, 77, 91);
+  text-decoration: underline rgb(214, 77, 91);
+}
+.gray.cursor {
+  background-color: rgb(47, 47, 47);
+  color: grey;
+  border-radius: 8px;
 }
